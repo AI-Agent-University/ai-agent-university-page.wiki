@@ -1,1 +1,2 @@
 Side bar
+More detail
