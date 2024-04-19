@@ -1,2 +1,0 @@
-Side bar
-More detail
